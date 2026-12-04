@@ -20,7 +20,6 @@
       ['SolveMotion', 'products/solvemotion.html'],
       ['SolveCrime', 'products/solvecrime.html'],
       ['SolveThrone', 'products/solvethrone.html'],
-      ['SolveOura - In Development', 'products/solveoura.html'],
       ['Command Center', 'applications.html#command-center']
     ]],
     ['Solutions', [
@@ -106,7 +105,7 @@
     brand.append(identity, description, link('About', navigationRoute('About', 'Our mission')), link('Contact', navigationRoute('About', 'Contact')), link('Support: support@solvemotionlabs.com', 'mailto:support@solvemotionlabs.com'), link('Business: ray.oneal@solvemotionlabs.com', 'mailto:ray.oneal@solvemotionlabs.com'));
     grid.append(brand);
     const columns = [
-      ['Applications', ['RayAI', 'SolveStudio + Agent', 'SolveMotion', 'SolvePharmacy', 'SolveMind', 'SolveCrime', 'SolveThrone', 'SolveOura - In Development'].map((name) => [name === 'SolveStudio + Agent' ? 'SolveStudio' : name, navigationRoute('Products', name)])],
+      ['Applications', ['RayAI', 'SolveStudio + Agent', 'SolveMotion', 'SolvePharmacy', 'SolveMind', 'SolveCrime', 'SolveThrone'].map((name) => [name === 'SolveStudio + Agent' ? 'SolveStudio' : name, navigationRoute('Products', name)])],
       ['Platform', ['Core 12', 'Command Center'].map((name) => [name, navigationRoute('Products', name)]).concat([['Intelligence Map', navigationRoute('Resources', 'Intelligence map')]])],
       ['Explore', [
         ['Products', navigationRoute('Products', 'Explore all products')],

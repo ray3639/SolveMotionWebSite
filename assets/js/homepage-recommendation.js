@@ -74,16 +74,6 @@
       educationalNextStepLabel: "Explore Pharmacy Education",
       educationalNextStepDestination: "education/pharmacy.html",
       description: "Explore careers connected to pharmacy, medication, pharmaceutical science, medication safety, research, and related pharmaceutical disciplines."
-    },
-    {
-      id: "recovery-wearables",
-      label: "Recovery, Wearables & Health Data Careers",
-      evidence: "Recovery and wearable signals",
-      application: "SolveOura",
-      applicationDestination: "products/solveoura.html",
-      educationalNextStepLabel: "Explore Recovery & Wearable Learning",
-      educationalNextStepDestination: "education/roadmap.html",
-      description: "Explore careers connected to recovery, wearable technology, health data, human performance signals, and related data-informed health disciplines."
     }
   ];
 
